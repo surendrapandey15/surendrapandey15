@@ -20,7 +20,7 @@ using Microsoft Azure, Terraform and DevOps practices.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/surendra-pandey1/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/surendrapandey15)
-![Anthropic](https://img.shields.io/badge/Anthropic-Claude_Certified_Associate-black?style=for-the-badge&logo=anthropic)
+
 </div>
 
 ---
