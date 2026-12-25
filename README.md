@@ -83,6 +83,13 @@ Currently working at **Tata Consultancy Services (TCS)**, with a strong interest
 
 ---
 
+### 🤖 AI & Automation Certifications
+
+| Certification | Organization |
+|---|---|
+| Claude Certified Associate – Foundations | Anthropic |
+
+
 ## 📂 Featured Projects
 
 Here are some of my hands-on Azure and DevOps projects:
