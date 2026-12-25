@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-banner.png" width="100%" alt="Surendra Pandey - Azure DevOps Engineer"/>
+<img src="./profile-banner.png.png" width="100%" alt="Surendra Pandey - Azure DevOps Engineer"/>
 
 </div>
 <!-- ====================================== -->
